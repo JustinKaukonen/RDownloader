@@ -1,0 +1,23 @@
+{
+  "reddit": {
+    "client_id": "",
+    "client_secret": "",
+    "username": "",
+    "password": "",
+    "user_agent": "RDownloader/1.0 by u/YOUR_USERNAME"
+  },
+  "ollama": {
+    "host": "http://localhost:11434",
+    "model": "qwen3:8b",
+    "think": false
+  },
+  "subreddit_mappings": {
+    "Falcom": {"prefix": "trails", "default_character": null},
+    "Varesa_Mains": {"prefix": "genshin varesa", "default_character": "Varesa"}
+  },
+  "ignored_subreddits": [],
+  "download_path": "./downloads",
+  "spoiler_path": "./downloads/spoilers",
+  "use_llm": false,
+  "batch_size": 25
+}
